@@ -2,7 +2,7 @@
 
 I am a [data scientist and AI researcher](https://cdenq.github.io/).
 
-As of 12/2023, this account is used only for open-source contributions, public research, and hobby projects.
+As of 12/2023, this account is used only for open-source contributions, independent research, and hobby projects.
 
 If you are a potential research or policy collaborator, please reach out via my institutional email. For all other purposes, you can reach me via [LinkedIn](https://www.linkedin.com/in/cdenq/) messaging.
 
