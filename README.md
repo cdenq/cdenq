@@ -1,12 +1,21 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=500&pause=1000&width=435&lines=Christopher+Denq;Data+Scientist;NLP+%26+Math+Researcher;AI+Policy+Researcher)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=500&pause=1000&width=435&lines=Christopher+Denq;Data+Scientist;CS+x+Law/Policy+Researcher)](https://git.io/typing-svg)
 
-I am a [data scientist and AI researcher](https://cdenq.github.io/).
+Welcome to my personal GitHub! I am a [data scientist and AI researcher](https://cdenq.github.io/).
 
-As of 12/2023, this account is used only for open-source contributions, independent research, and hobby projects.
+As of 12/2023, this account is used only for open-source contributions and hobby projects.
 
-If you are a potential research or policy collaborator, please reach out via my institutional email. For all other purposes, you can reach me via [LinkedIn](https://www.linkedin.com/in/cdenq/) messaging.
+### Research
 
-Repo last updated: 9/03/2025.
+If publicly available, my research can be found here:
+- [ISAS Hub](), University of Springfield Illinois (lab org undergoing update)
+- [ReDAS Lab](https://github.com/ReDASers), University of Houston
+- [Fullerton Research Group](https://github.com/Fullerton-Research-Team), Princeton University
+
+If you are a potential research or policy collaborator, please reach out via your institutional email!
+
+### Other
+
+For all other purposes, you can reach me via LinkedIn messaging.
 
 <!-- [![Website](https://img.shields.io/badge/website-343434?style=for-the-badge&logo=About.me&logoColor=white)](https://cdenq.github.io/)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cdenq/)
