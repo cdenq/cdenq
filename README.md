@@ -6,12 +6,12 @@ As of 12/2023, this account is used only for open-source contributions and hobby
 
 ### Research
 
-If publicly available, my research can be found here:
+My research can be found here:
 - [ISAS Hub](), University of Springfield Illinois (lab org undergoing update)
 - [ReDAS Lab](https://github.com/ReDASers), University of Houston
 - [Fullerton Research Group](https://github.com/Fullerton-Research-Team), Princeton University
 
-If you are a potential research or policy collaborator, please reach out via your institutional email!
+If you are a potential research or policy collaborator, please reach out via institutional email.
 
 ### Other
 
