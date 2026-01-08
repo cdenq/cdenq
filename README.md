@@ -2,7 +2,7 @@
 
 Welcome to my personal GitHub! I am a [data scientist and AI researcher](https://cdenq.github.io/).
 
-As of 12/2023, this account is used only for open-source contributions and hobby projects.
+As of 2023, this account is used only for personal open-source contributions and hobby projects. All other work has been migrated to their respective repos.
 
 ### Research
 
@@ -15,7 +15,7 @@ If you are a potential research or policy collaborator, please reach out via ins
 
 ### Other
 
-For all other purposes, you can reach me via LinkedIn messaging.
+For all other purposes, you can reach me via [LinkedIn messaging](https://www.linkedin.com/in/cdenq/).
 
 <!-- [![Website](https://img.shields.io/badge/website-343434?style=for-the-badge&logo=About.me&logoColor=white)](https://cdenq.github.io/)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cdenq/)
