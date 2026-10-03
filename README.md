@@ -2,14 +2,19 @@
 
 Welcome to my personal GitHub! I am a [data scientist and AI researcher](https://cdenq.github.io/).
 
-As of 2023, this account is used **only** for personal open-source contributions and hobby projects. All other publicly available work has been migrated to their respective organization homes.
+As of 2023, this account is used only for open-source or personal hobby projects. All other publicly available work has been migrated to their respective organization homes.
 
 ### Research
 
 My research can be found here:
-- [ISAS Hub](https://github.com/ISAS-Hub), University of Springfield Illinois
-- [ReDAS Lab](https://github.com/ReDASers), University of Houston
-- [Fullerton Research Group](https://github.com/Fullerton-Research-Team), Princeton University
+- [ISAS Hub](https://github.com/ISAS-Hub) @ University of Springfield Illinois
+  - PI: L. Kong (University of Springfield Illinois)
+- [ReDAS Lab](https://github.com/ReDASers) @ University of Houston
+  - PI: R. Verma (University of Houston)
+- [GTLA Team](https://github.com/Fullerton-Research-Team)
+  - PIs: A. Korolova*, M. Braverman*, P. Henderson* (*Princeton University)
+- [Agentic Moral Alignment Team](https://github.com/Agentic-Moral-Alignment/)
+  - PI: E. Tennant (Google Deepmind)
 
 If you are a potential research or policy collaborator, please reach out via institutional email.
 
