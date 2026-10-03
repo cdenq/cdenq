@@ -7,14 +7,14 @@ As of 2023, this account is used only for open-source or personal hobby projects
 ### Research
 
 My research can be found here:
-- [ISAS Hub](https://github.com/ISAS-Hub) @ University of Springfield Illinois
-  - PI: L. Kong (University of Springfield Illinois)
-- [ReDAS Lab](https://github.com/ReDASers) @ University of Houston
-  - PI: R. Verma (University of Houston)
-- [GTLA Team](https://github.com/Fullerton-Research-Team)
-  - PIs: A. Korolova*, M. Braverman*, P. Henderson* (*Princeton University)
 - [Agentic Moral Alignment Team](https://github.com/Agentic-Moral-Alignment/)
   - PI: E. Tennant (Google Deepmind)
+- [GTLA Team](https://github.com/Fullerton-Research-Team)
+  - PIs: A. Korolova*, M. Braverman*, P. Henderson* (*Princeton University)
+- [ReDAS Lab](https://github.com/ReDASers)
+  - PI: R. Verma (University of Houston)
+- [ISAS Hub](https://github.com/ISAS-Hub)
+  - PI: L. Kong (University of Springfield Illinois)
 
 If you are a potential research or policy collaborator, please reach out via institutional email.
 
