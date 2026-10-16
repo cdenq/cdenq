@@ -1,17 +1,20 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=500&pause=1000&width=435&lines=Christopher+Denq;Data+Scientist;CS+x+Law/Policy+Researcher)](https://git.io/typing-svg)
 
-Welcome to my personal GitHub! I am a [data scientist and AI researcher](https://cdenq.github.io/).
+Welcome to my personal GitHub! I am an [AI engineer and researcher](https://cdenq.github.io/).
 
-As of 2023, this account is used **only** for personal open-source contributions and hobby projects. All other publicly available work has been migrated to their respective organization homes.
+As of 2023, this account is used **only** for my hobby projects. All other publicly available work has been migrated to their respective organization homes.
 
 ### Research
 
 My research can be found here:
-- [ISAS Hub](https://github.com/ISAS-Hub), University of Springfield Illinois
-- [ReDAS Lab](https://github.com/ReDASers), University of Houston
-- [Fullerton Research Group](https://github.com/Fullerton-Research-Team), Princeton University
-
-If you are a potential research or policy collaborator, please reach out via institutional email.
+- [Agentic Moral Alignment Team](https://github.com/Agentic-Moral-Alignment/)
+  - w/ M. Lovett (Dartmouth Universty), E. Tennant (Google Deepmind)
+- [GTLA Team](https://github.com/Fullerton-Research-Team)
+  - w/ E. Fullerton*, A. Korolova*, M. Braverman* (*Princeton University)
+- [ReDAS Lab](https://github.com/ReDASers)
+  - w/ R. Verma (University of Houston)
+- [ISAS Hub](https://github.com/ISAS-Hub)
+  - w/ L. Kong (University of Springfield Illinois)
 
 ### Other
 
