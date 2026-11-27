@@ -2,7 +2,7 @@
 
 Welcome to my personal GitHub! I am an [AI engineer and researcher](https://cdenq.github.io/).
 
-As of 2023, this account is used **only** for my hobby projects. All other publicly available work has been migrated to their respective organization homes.
+As of 2023, all research will be housed in their respective organization homes. This account is used *only* for my hobby projects, which is mostly open-source development for AzerothCore, module development for Tabletop Simulator, and tooling for in-person board game tournaments.
 
 ### Research
 
